@@ -80,7 +80,7 @@ def main() -> None:
     draw.text((70, 224), "GLM Fox", font=f_title, fill=(255, 255, 255, 255))
     draw.text((70, 290), "Cursors", font=f_title, fill=acc)
     draw.text((72, 372), "智谱阔耳狐娘 · 全 17 状态 4K 鼠标指针套装", font=f_sub, fill=(246, 244, 255, 255))
-    draw.text((72, 408), "Monochrome Fox & Z Emblem HiDPI Cursor Pack (32–128px)", font=f_sub2, fill=(214, 212, 232, 255))
+    draw.text((72, 408), "Monochrome Fox & Z HiDPI Cursor Pack (32–128px)", font=f_sub2, fill=(214, 212, 232, 255))
 
     chips = [
         ("17 全状态 · 4K 超清", (74, 466, 290, 508)),
