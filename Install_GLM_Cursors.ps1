@@ -15,7 +15,7 @@ $ErrorActionPreference = "Stop"
 
 if (-not $Theme -and -not $Size -and -not $NoPrompt) {
     Write-Host ""
-    Write-Host "=== GLM Fox Cursors v1.0.0 安装向导 ===" -ForegroundColor Cyan
+    Write-Host "=== GLM Fox Cursors v1.2.1 安装向导 ===" -ForegroundColor Cyan
 
     Write-Host "第一步：请选择配色主题：" -ForegroundColor Yellow
     Write-Host "  [1] 墨狐银徽 Obsidian（曜黑墨绒 + 霜白狐耳 + 铂银 Z 徽记，推荐）"
